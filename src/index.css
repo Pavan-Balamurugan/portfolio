@@ -1,0 +1,137 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+  --font-mono: 'Space Grotesk', monospace;
+  --color-accent: #06b6d4;
+  --color-accent-dim: #06b6d420;
+  --color-surface: #111111;
+  --color-surface-light: #1a1a1a;
+  --color-border: #ffffff10;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  background-color: #0a0a0a;
+  color: #e5e5e5;
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: #06b6d440;
+  color: #ffffff;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* ============================================
+   SPACING FIXES — paste at bottom of src/index.css
+   ============================================ */
+ 
+/* Give every section generous vertical padding and horizontal breathing room */
+section {
+  padding: 5rem 2rem;
+}
+ 
+@media (min-width: 768px) {
+  section {
+    padding: 6rem 3rem;
+  }
+}
+ 
+@media (min-width: 1024px) {
+  section {
+    padding: 7rem 4rem;
+  }
+}
+ 
+/* Cap content width and center it */
+section > div {
+  max-width: 72rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+ 
+/* Section headings — more space below */
+section h2 {
+  margin-bottom: 1rem;
+}
+ 
+/* About section — more gap between bio and skills */
+#about .grid {
+  gap: 3rem;
+}
+ 
+/* Project cards — internal padding and gap between cards */
+#projects .grid {
+  gap: 1.75rem;
+}
+ 
+/* Experience section — left padding for the timeline */
+#experience ul,
+#experience ol {
+  padding-left: 0.5rem;
+}
+ 
+/* Education cards — gap between them */
+#education .grid {
+  gap: 1.5rem;
+}
+ 
+/* Contact section — tighter, centered feel */
+#contact {
+  padding-top: 4rem;
+  padding-bottom: 5rem;
+}
+ 
+/* Subtle divider between major sections */
+#about,
+#projects,
+#experience,
+#education,
+#contact {
+  border-top: 1px solid rgba(255, 255, 255, 0.04);
+}
+ 
+/* Fix the left-edge clipping on "Research Intern" and "Joint Secretary" text */
+#experience {
+  overflow: visible;
+}
+ 
+/* Hero — push content down from navbar */
+section:first-of-type {
+  padding-top: 8rem;
+}
+
+/* Shimmer animation for project card borders */
+@keyframes shimmer {
+  0%, 100% { opacity: 0.6; }
+  50% { opacity: 1; }
+}

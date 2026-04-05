@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(claude config:*)",
+      "Bash(mkdir -p src/components src/data)",
+      "Bash(rm -f src/App.css src/assets/react.svg)"
+    ]
+  }
+}
