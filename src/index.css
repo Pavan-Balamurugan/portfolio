@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-@theme {
+:root {
   --font-sans: 'Inter', sans-serif;
   --font-mono: 'Space Grotesk', monospace;
   --color-accent: #06b6d4;
